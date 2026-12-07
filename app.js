@@ -39,7 +39,7 @@ const allLessons=curriculum.flatMap((g,gi)=>g.lessons.map((l,li)=>({...l,groupIn
 const allQuestions=allLessons.flatMap((l,li)=>l.quiz.map((q,qi)=>({id:`${li}-${qi}`,lessonIndex:li,title:l.title,question:q[0],options:q[1],answer:q[2],explain:q[3]})));
 const PROFILE_KEY='ai-map-progress-v3', RANK_KEY='ai-map-ranks-v2';
 const defaultProfile=()=>({done:[],answered:0,correct:0,xp:0,matches:0});
-let profile=readStore(PROFILE_KEY,defaultProfile()), activeLesson=0, lessonAnswers={}, selectedCategory='全部';
+let profile=readStore(PROFILE_KEY,defaultProfile), activeLesson=0, lessonAnswers={}, selectedCategory='全部';
 function readStore(key,fallback){try{return JSON.parse(localStorage.getItem(key))||fallback()}catch{return fallback()}}
 function writeStore(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch{}}
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
