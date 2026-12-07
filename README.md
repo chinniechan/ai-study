@@ -1,13 +1,20 @@
 # AI 学习地图
 
-一个从模型原理到 AI 应用工程的中文互动学习平台，包含 7 节短课、术语说明、小测验和本地进度保存。
+一个无需构建工具的中文 AI 学习平台，覆盖从基础概念到 AI 工程实践的分级课程。
 
-## 本地离线查看
+## 学习内容
 
-下载仓库中的 `index.html`，直接用浏览器打开即可。页面不依赖外部图片、字体或在线服务；学习进度保存在当前浏览器。
+- 17 节课程：模型、训练、推理、上下文工程、RAG、API、MCP、Agent、Harness、评估与部署
+- 每课小测与即时解释，进度和学习积分保存在本机
+- 跨设备实时 PK 房间：最多 6 人，房间码邀请，8 题同步对战
+- AI 词典和离线课程
 
-## GitHub Pages 与离线缓存
+## 本地查看
 
-GitHub Actions 会在推送到 `main` 分支后自动发布网站。首次联网打开页面后，浏览器会缓存课程和离线文件；之后可离线查看。进度保存在当前设备的浏览器中。
+打开 `outputs/index.html`。首次缓存后，课程和测验可离线使用。实时 PK 需要联网；每场房间榜会同步，但本机 PK 榜只保存在当前浏览器，不是跨设备的全站排行榜。
 
-发布工作流位于 `.github/workflows/pages.yml`，网站文件位于仓库根目录。
+## GitHub Pages
+
+本地网页源文件在 `outputs/`。当前公开 Pages 站点将 `index.html`、`styles.css`、`app.js`、`sw.js` 和 `manifest.json` 放在仓库根目录发布。站点地址：[https://chinniechan.github.io/ai-study/](https://chinniechan.github.io/ai-study/)。
+
+跨设备房间使用 PeerJS Cloud 做连接协商，答题数据在参与者浏览器间点对点传输。网络或防火墙限制可能导致连接失败；课程学习不依赖联机服务。

@@ -3,39 +3,107 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f6f1">
-  <meta name="description" content="从模型原理到 AI 应用，循序渐进学习 AI 工程。">
-  <title>AI 学习地图 · 从模型到 Agent</title>
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="从 AI 小白到 AI 工程实践者：课程、测验、房间 PK 与 AI 词典。">
+  <title>AI 学习地图 · 从小白到工程实践者</title>
   <link rel="manifest" href="manifest.json">
-  <style>
-    :root{--ink:#182823;--muted:#718079;--paper:#f7f6f1;--white:#fffefa;--line:#e5e5dc;--green:#28654f;--lime:#d9ef88;--blue:#dce9f3;--peach:#f8dfd2;--lav:#e9e1f2;--shadow:0 18px 50px #253b2d12}
-    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}button,input{font:inherit}button{cursor:pointer}.shell{max-width:1220px;margin:auto;padding:0 30px}.top{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:-.03em}.brand-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:var(--green);color:white;font-size:19px}.top-right{display:flex;align-items:center;gap:20px;color:var(--muted);font-size:13px}.offline{display:flex;align-items:center;gap:7px}.dot{height:8px;width:8px;border-radius:50%;background:#73a982}.hero{padding:50px 0 32px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}.eyebrow{color:var(--green);text-transform:uppercase;font-weight:750;font-size:12px;letter-spacing:.13em}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.12;letter-spacing:-.06em;margin:14px 0 18px;max-width:700px}.hero p{color:#64736b;max-width:560px;font-size:17px;margin:0 0 23px}.primary{background:var(--green);border:0;color:#fff;border-radius:999px;padding:12px 20px;font-weight:700;box-shadow:0 6px 16px #28654f28}.primary:hover{background:#1d513e}.hero-card{border-radius:26px;background:#e7eddf;min-height:240px;padding:26px;position:relative;overflow:hidden}.hero-card:before,.hero-card:after{content:"";position:absolute;border-radius:50%;border:1px solid #78947755}.hero-card:before{width:260px;height:260px;right:-35px;top:20px}.hero-card:after{width:190px;height:190px;right:0;top:55px}.orbit-label{position:relative;z-index:1;font-size:12px;color:#55715e;font-weight:700;letter-spacing:.1em}.orbit{height:190px;position:relative;z-index:1;display:flex;align-items:center;justify-content:center}.core{display:grid;place-items:center;width:74px;height:74px;background:var(--green);color:white;border-radius:50%;font-size:22px;box-shadow:0 0 0 10px #28654f18}.bubble{position:absolute;border-radius:999px;padding:7px 13px;background:var(--white);box-shadow:0 5px 20px #20382b12;font-size:12px;font-weight:700}.b1{top:16px;left:17%}.b2{right:7%;top:62px}.b3{bottom:6px;right:25%}.b4{bottom:24px;left:8%}.main{display:grid;grid-template-columns:285px 1fr;gap:24px;padding:18px 0 70px}.side,.panel{background:var(--white);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}.side{padding:20px 15px;height:max-content;position:sticky;top:18px}.side-title{display:flex;justify-content:space-between;align-items:center;padding:0 7px 13px;font-size:13px;font-weight:750}.count{color:var(--muted);font-weight:500}.module{display:flex;width:100%;gap:12px;text-align:left;padding:12px 10px;border:0;border-radius:13px;background:transparent;color:var(--ink);align-items:center;margin:3px 0}.module:hover{background:#f5f5ee}.module.active{background:#edf2e9}.module .num{width:31px;height:31px;display:grid;place-items:center;border-radius:10px;background:#eff0e8;font-size:12px;font-weight:750;color:#657267;flex:none}.module.active .num{background:var(--green);color:white}.module b{display:block;font-size:13px}.module small{display:block;color:var(--muted);font-size:11px;margin-top:1px}.panel{padding:30px;min-height:520px}.crumb{font-size:12px;color:var(--muted);margin-bottom:8px}.lesson-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}.lesson-head h2{font-size:30px;line-height:1.25;letter-spacing:-.04em;margin:4px 0 8px}.lesson-head p{color:var(--muted);margin:0}.tag{font-size:11px;font-weight:700;background:#edf2e9;color:var(--green);border-radius:99px;padding:6px 10px;white-space:nowrap}.progress-line{height:5px;border-radius:5px;background:#eeeee8;margin:24px 0 28px;overflow:hidden}.progress-line span{height:100%;display:block;width:8%;background:#94b96e;border-radius:5px;transition:width .3s}.lesson-body h3{font-size:17px;margin:22px 0 8px;letter-spacing:-.02em}.lesson-body p{color:#55635b;margin:0 0 14px}.lesson-body strong{color:var(--ink)}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:17px;background:#f5f5ef;border-radius:14px;margin:15px 0}.flow span{border:1px solid #e5e5da;background:white;border-radius:9px;padding:8px 11px;font-size:12px;font-weight:650}.flow i{font-style:normal;color:#9aa59c}.note{border-left:3px solid #92b66d;background:#f4f6ec;padding:13px 15px;border-radius:0 12px 12px 0;color:#5b685b;font-size:13px;margin:17px 0}.term-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.term{padding:14px;border-radius:13px;background:#f6f5ef;border:1px solid #eeeee6}.term b{display:block;font-size:13px;margin-bottom:3px}.term span{color:var(--muted);font-size:12px}.quiz{margin-top:25px;padding:20px;border-radius:16px;background:#f1f4ec}.quiz-title{font-weight:750;margin-bottom:11px}.answers{display:flex;gap:9px;flex-wrap:wrap}.answer{background:white;border:1px solid #e3e6dc;color:var(--ink);padding:9px 13px;border-radius:10px;font-size:13px}.answer:hover{border-color:var(--green)}.answer.correct{border-color:#579574;background:#eaf4ec}.answer.wrong{border-color:#d58a79;background:#fff0eb}.feedback{font-size:13px;margin-top:10px;color:#58665c;min-height:22px}.lesson-foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);margin-top:25px;padding-top:18px}.lesson-foot small{color:var(--muted)}.secondary{border:1px solid var(--line);background:white;border-radius:999px;padding:9px 15px;color:var(--ink);font-weight:650}.secondary:disabled{opacity:.45;cursor:default}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#1d342a;color:white;padding:10px 17px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .25s;pointer-events:none}.toast.show{opacity:1}.footer{color:var(--muted);font-size:12px;padding:0 0 26px;text-align:center}
-    @media(max-width:800px){.shell{padding:0 17px}.top{height:65px}.hero{grid-template-columns:1fr;padding-top:34px;gap:18px}.hero-card{min-height:210px}.main{grid-template-columns:1fr;padding-top:6px}.side{position:static;display:flex;overflow:auto;gap:5px;padding:10px}.side-title{display:none}.module{min-width:155px;margin:0}.panel{padding:21px;min-height:0}.term-grid{grid-template-columns:1fr}.hero h1{font-size:42px}.top-right{gap:9px}.top-right span:nth-child(2){display:none}}
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="shell">
-  <header class="top"><div class="brand"><div class="brand-icon">✳</div><span>AI 学习地图</span></div><div class="top-right"><span class="offline"><i class="dot"></i><span id="offlineLabel">离线可用</span></span><span>你的进度保存在本机</span></div></header>
-  <section class="hero"><div><div class="eyebrow">A friendly guide to AI</div><h1>从模型原理，<br>走到 AI 应用。</h1><p>把 AI 的关键概念连成一张地图。短课、术语卡和小测验，陪你一步步看懂模型如何学习、推理和行动。</p><button class="primary" id="continueBtn">继续学习 <span aria-hidden="true">→</span></button></div><div class="hero-card"><div class="orbit-label">THE AI SYSTEM</div><div class="orbit"><div class="core">AI</div><div class="bubble b1">模型 · Model</div><div class="bubble b2">上下文 · Context</div><div class="bubble b3">工具 · Tools</div><div class="bubble b4">数据 · Data</div></div></div></section>
-  <main class="main"><aside class="side"><div class="side-title"><span>学习路线</span><span class="count" id="courseCount">0 / 7</span></div><div id="moduleList"></div></aside><section class="panel" id="lessonPanel" aria-live="polite"></section></main>
-  <footer class="footer">课程内容会逐步展开 · 学习进度只保存在当前浏览器</footer>
-</div><div class="toast" id="toast"></div>
-<script>
-const lessons=[
- {title:"模型是什么？",sub:"从一个猜下一个字的小任务开始",time:"4 分钟",tag:"第一课 · 模型基础",body:`<h3>先想象一个填空题</h3><p>给电脑看这句话：<strong>“今天外面下雨，我出门带了把……”</strong> 它需要猜接下来最合适的内容。大型语言模型做的事也有点像这样：根据已经看到的内容，计算接下来哪些 token 更合适，再一个一个生成出来。</p><div class="flow"><span>看到已有内容</span><i>→</i><span>计算下一个 token</span><i>→</i><span>接着生成</span></div><h3>模型里面的“参数”</h3><p>可以把模型想象成一台有很多旋钮的机器。每个旋钮代表一个<strong>参数</strong>，参数数值会影响模型怎样处理输入、怎样预测下一个 token。训练开始时，这些数值还不能很好地完成任务。</p><p>训练时，模型会看材料、尝试预测、比较预测和实际内容之间的差距，再微调许多参数。反复调整后，模型逐渐学到文字和概念之间的模式。</p><div class="note">模型不是装满标准答案的盒子。它根据学到的模式生成内容，因此能说得流畅，也仍然可能出错。</div><h3>今天的词汇</h3><div class="term-grid"><div class="term"><b>模型 Model</b><span>处理输入并产生结果的计算系统。</span></div><div class="term"><b>参数 Parameters</b><span>影响模型计算结果的一组数值。</span></div><div class="term"><b>Token</b><span>模型处理文字时使用的片段单位。</span></div></div>`,question:"训练好的模型拿来回答一个新问题，这一步叫什么？",choices:["训练 Training","推理 Inference","标注 Labeling"],correct:1,explain:"答对了！训练会调整参数；推理是用训练好的模型处理新输入。"},
- {title:"文字如何变成数字？",sub:"Token、词表与向量",time:"6 分钟",tag:"第二课 · 表示方式",body:`<h3>计算机处理的是数字</h3><p>模型不能直接像人一样阅读文字。文字会先交给<strong>分词器（tokenizer）</strong>，切成一段段 token，再把 token 对应到数字 ID。</p><div class="flow"><span>“你好 AI”</span><i>→</i><span>token 切分</span><i>→</i><span>数字 ID</span><i>→</i><span>向量</span></div><p>每个 token 会映射为一串数字，叫<strong>向量（embedding）</strong>。训练会让向量逐渐编码有用的关系，例如相似语境里的词可能呈现相近的表示。</p><div class="note">Token 不一定等于一个汉字或一个单词。同一句话在不同分词器里，切法也可能不同。</div><h3>今天的词汇</h3><div class="term-grid"><div class="term"><b>Tokenizer</b><span>把文字切成 token 的工具。</span></div><div class="term"><b>词表 Vocabulary</b><span>分词器认识的 token 集合。</span></div><div class="term"><b>Embedding</b><span>把 token 表示成数字向量。</span></div></div>`,question:"Embedding 最直接的作用是什么？",choices:["把 token 转成数字向量","把模型答案存成网页","自动检查事实真假"],correct:0,explain:"对！Embedding 是模型内部表示 token 的数字向量。"},
- {title:"神经网络与 Transformer",sub:"模型如何处理上下文关系",time:"7 分钟",tag:"第三课 · 模型结构",body:`<h3>从很多层计算中找关系</h3><p>神经网络由许多计算层组成。信息经过一层层变换，模型会把输入里的模式转成更适合当前任务的表示。语言模型常用的一类结构叫<strong>Transformer</strong>。</p><p>Transformer 的关键机制之一是<strong>注意力（attention）</strong>：计算一个 token 处理时，哪些其他 token 的信息更相关。比如“苹果发布了新手机，它很轻”里的“它”，模型需要结合前文判断指代对象。</p><div class="note">注意力不是人类意识。它是一种计算输入各部分关联程度的方法。</div><h3>今天的词汇</h3><div class="term-grid"><div class="term"><b>神经网络</b><span>由多层数学计算组成的模型结构。</span></div><div class="term"><b>Transformer</b><span>广泛用于现代语言模型的网络架构。</span></div><div class="term"><b>Attention</b><span>让模型计算上下文中不同部分的关联。</span></div></div>`,question:"Attention 主要帮助模型做什么？",choices:["计算输入不同部分的关联","连接电脑的网络","代替训练数据"],correct:0,explain:"是的，它会计算上下文中不同 token 之间的关联程度。"},
- {title:"模型怎样学会预测？",sub:"损失函数、梯度与训练循环",time:"8 分钟",tag:"第四课 · 训练原理",body:`<h3>训练像不断校准旋钮</h3><p>模型先做预测，再用<strong>损失函数（loss function）</strong>衡量预测和目标差得多远。训练算法根据差距计算怎样调整参数，这个过程依赖<strong>反向传播（backpropagation）</strong>和<strong>梯度下降（gradient descent）</strong>等方法。</p><div class="flow"><span>预测</span><i>→</i><span>计算 Loss</span><i>→</i><span>求梯度</span><i>→</i><span>更新参数</span></div><p><strong>学习率（learning rate）</strong>控制每次调整的幅度；一次处理多少样例与 batch 等概念有关。调整太猛可能不稳定，调整太小则训练很慢。</p><div class="note">训练是优化过程，不是把所有数据逐字复制进模型。数据质量、模型结构和训练设置都会影响结果。</div>`,question:"Loss 在训练中主要用来表示什么？",choices:["预测与目标之间的差距","模型文件的大小","网络连接速度"],correct:0,explain:"答对了！Loss 衡量当前预测偏离训练目标的程度。"},
- {title:"从预训练到对齐",sub:"基础模型如何变成会听指令的助手",time:"8 分钟",tag:"第五课 · 训练阶段",body:`<h3>训练常常分成不同阶段</h3><p><strong>预训练（pretraining）</strong>让模型从大量材料中学习语言模式和知识关联。之后可以做<strong>监督微调（SFT）</strong>，用示范问答教它按指令完成任务。</p><p>团队还会用人类反馈或偏好数据，让模型更倾向于有帮助、清楚且安全的回答。这类工作常叫<strong>对齐（alignment）</strong>；具体方法会因模型和团队而不同。</p><div class="flow"><span>预训练</span><i>→</i><span>指令微调</span><i>→</i><span>偏好与安全调整</span><i>→</i><span>评估</span></div><div class="note">微调是在已有模型基础上继续调整参数。提示词则是在使用时改变输入；两者不是一回事。</div>`,question:"只修改提示词、没有改模型参数，算微调吗？",choices:["算，任何输入变化都是微调","不算，是在使用时改变上下文","算，只要答案改变就算"],correct:1,explain:"正确！微调会更新参数；改提示词是在推理时调整输入。"},
- {title:"评估、推理与模型发布",sub:"训练完成后，模型怎样被检验和使用",time:"7 分钟",tag:"第六课 · 模型使用",body:`<h3>训练完还要检查</h3><p>模型会在训练之外的数据和任务上评估。常见术语包括<strong>验证集</strong>、<strong>测试集</strong>、基准测试（benchmark）、准确率、延迟和吞吐量。评估帮助团队发现模型擅长什么、容易在哪些地方失败。</p><p>训练好的模型处理新输入，叫<strong>推理（inference）</strong>。推理会消耗计算资源；量化（quantization）等技术可以减少模型占用，但可能影响质量。</p><div class="note">模型发布不代表模型永远正确。版本更新后，表现、速度、成本都可能变化，需要持续监测。</div>`,question:"模型处理一个新问题、生成回答的阶段叫？",choices:["预训练","推理","数据标注"],correct:1,explain:"对！推理是用已训练模型处理新输入。"},
- {title:"把模型接进应用",sub:"上下文、API、RAG、MCP 与 Agent",time:"10 分钟",tag:"第七课 · AI 工程",body:`<h3>模型只是应用中的一个部件</h3><p>应用要决定给模型哪些<strong>上下文</strong>：指令、对话历史、检索资料和工具结果。通过<strong>API</strong>，程序按约定把输入发给模型服务并接收输出。</p><p><strong>RAG</strong>会先从外部资料库检索相关内容，再把结果交给模型。<strong>工具调用</strong>让模型提出一个结构化动作，由程序执行。<strong>MCP</strong>是一种标准协议，帮助 AI 应用连接提供工具和数据的服务。</p><p><strong>Agent</strong>可以循环规划、调用工具并观察结果；<strong>Harness</strong>负责组织上下文、工具、执行循环和限制。</p><div class="flow"><span>用户</span><i>→</i><span>上下文工程</span><i>→</i><span>模型</span><i>→</i><span>工具 / RAG</span><i>↺</i><span>回答</span></div><div class="note">API 是程序交互的约定；MCP 是用于连接模型应用与工具/数据的一种标准协议。Agent 是运行方式，Harness 是支撑它运行的系统。</div>`,question:"RAG 的典型做法是什么？",choices:["先检索资料，再把相关内容交给模型","重新训练一个全新模型","把网页直接变成 API"],correct:0,explain:"答对了！RAG 会先检索外部资料，再让模型基于资料回答。"}
-];
-const labels=["模型基础","表示方式","模型结构","训练原理","训练阶段","模型使用","AI 工程"];let active=0;const done=new Set(JSON.parse(localStorage.getItem("ai-map-done")||"[]"));
-function renderList(){const list=document.getElementById('moduleList');list.innerHTML=lessons.map((l,i)=>`<button class="module ${i===active?'active':''}" data-i="${i}"><span class="num">${done.has(i)?'✓':String(i+1).padStart(2,'0')}</span><span><b>${l.title}</b><small>${labels[i]} · ${l.time}</small></span></button>`).join('');list.querySelectorAll('button').forEach(b=>b.onclick=()=>show(+b.dataset.i));document.getElementById('courseCount').textContent=`${done.size} / ${lessons.length}`}
-function show(i){active=i;renderList();const l=lessons[i];document.getElementById('lessonPanel').innerHTML=`<div class="crumb">课程路线　/　${labels[i]}</div><div class="lesson-head"><div><h2>${l.title}</h2><p>${l.sub}</p></div><span class="tag">${l.tag}</span></div><div class="progress-line"><span style="width:${Math.round((done.size/lessons.length)*100)}%"></span></div><article class="lesson-body">${l.body}<div class="quiz"><div class="quiz-title">想一想 · ${l.question}</div><div class="answers">${l.choices.map((c,j)=>`<button class="answer" data-j="${j}">${c}</button>`).join('')}</div><div class="feedback" id="feedback"></div></div></article><div class="lesson-foot"><small>预计 ${l.time} · 完成后进度自动保存</small><button class="secondary" id="completeBtn">${done.has(i)?'已完成 ✓':'标记完成'}</button></div>`;document.querySelectorAll('.answer').forEach(b=>b.onclick=()=>{const j=+b.dataset.j,fb=document.getElementById('feedback');document.querySelectorAll('.answer').forEach(x=>x.classList.remove('correct','wrong'));if(j===l.correct){b.classList.add('correct');fb.textContent=l.explain;done.add(i);localStorage.setItem('ai-map-done',JSON.stringify([...done]));renderList();document.querySelector('.progress-line span').style.width=`${Math.round((done.size/lessons.length)*100)}%`}else{b.classList.add('wrong');fb.textContent='再想一下：回到上面的课程内容找找线索。'}});document.getElementById('completeBtn').onclick=()=>{done.add(i);localStorage.setItem('ai-map-done',JSON.stringify([...done]));renderList();show(i);toast('已记录学习进度')};}
-function toast(s){const t=document.getElementById('toast');t.textContent=s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1700)}
-document.getElementById('continueBtn').onclick=()=>{const next=lessons.findIndex((_,i)=>!done.has(i));show(next<0?0:next);document.getElementById('lessonPanel').scrollIntoView({behavior:'smooth',block:'start'})};show(0);
-if('serviceWorker'in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').then(()=>document.getElementById('offlineLabel').textContent='已开启离线缓存').catch(()=>document.getElementById('offlineLabel').textContent='可下载单页离线版');
-</script>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="AI 学习地图首页"><span class="brand-mark">✳</span><span>AI 学习地图</span></a>
+      <div class="top-meta"><span class="offline-status"><i class="status-dot"></i><span id="offlineLabel">离线课程可用</span></span><span class="saved-note">进度保存在本机</span></div>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow">A practical path through AI</div>
+        <h1>从听懂 AI，<br>到亲手搭出 AI 系统。</h1>
+        <p>17 节循序渐进的课程，带你从模型、训练和推理，一路学到上下文工程、RAG、MCP、Agent 与 Harness。用测验检验理解，再和朋友实时 PK。</p>
+        <div class="hero-actions"><button class="primary" id="continueBtn">继续学习 <span>→</span></button><button class="text-button" data-view-link="arena">去 PK 房间 <span>↗</span></button></div>
+        <div class="hero-pills"><span>无须编程起步</span><span>离线课程</span><span>跨设备房间 PK</span></div>
+      </div>
+      <div class="hero-visual" aria-label="AI 系统由模型、上下文、工具和数据共同组成">
+        <div class="visual-caption">AN AI SYSTEM IS MORE THAN A MODEL</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="visual-core">AI</div>
+        <span class="float-chip chip-model">模型 · Model</span><span class="float-chip chip-context">上下文 · Context</span><span class="float-chip chip-tools">工具 · Tools</span><span class="float-chip chip-data">数据 · Data</span>
+        <span class="visual-caption-bottom">从原理到工程，一张地图学明白</span>
+      </div>
+    </section>
+
+    <div class="stats-row">
+      <div class="stat-card"><span class="stat-icon green">学</span><div><strong id="statLessons">0 / 17</strong><small>已掌握课程</small></div></div>
+      <div class="stat-card"><span class="stat-icon peach">答</span><div><strong id="statAccuracy">0%</strong><small>测验正确率</small></div></div>
+      <div class="stat-card"><span class="stat-icon blue">星</span><div><strong id="statXP">0 XP</strong><small>学习积分</small></div></div>
+      <div class="stat-card"><span class="stat-icon lilac">PK</span><div><strong id="statMatches">0</strong><small>完成对战</small></div></div>
+    </div>
+
+    <nav class="main-nav" aria-label="学习平台导航">
+      <button class="nav-tab active" data-view="course">课程路线</button><button class="nav-tab" data-view="arena">实时 PK</button><button class="nav-tab" data-view="glossary">AI 词典</button>
+      <span class="nav-caption">从概念理解，到系统设计与实战</span>
+    </nav>
+
+    <main>
+      <section class="view active" id="courseView">
+        <div class="course-layout">
+          <aside class="roadmap panel">
+            <div class="roadmap-heading"><div><span class="overline">YOUR ROADMAP</span><h2>学习路线</h2></div><span class="course-count" id="courseCount">0 / 17</span></div>
+            <div class="total-progress"><span id="totalProgress"></span></div>
+            <div id="moduleList"></div>
+            <div class="level-note"><span class="level-icon">✦</span><div><b>终点不是背完术语</b><small>最终挑战：设计一个带工具与评估的 AI 学习助手。</small></div></div>
+          </aside>
+          <section class="lesson-panel panel" id="lessonPanel" aria-live="polite"></section>
+        </div>
+      </section>
+
+      <section class="view" id="arenaView">
+        <div class="arena-header"><div><span class="overline">LIVE ROOM · FRIENDS CHALLENGE</span><h2>AI 知识 PK 房</h2><p>创建房间，把房间码发给朋友。大家用自己的设备作答，比分实时同步。</p></div><div class="arena-badge">⚡ 实时对战</div></div>
+        <div class="safety-note">请用昵称，不要填写真实姓名、联系方式或学校信息。房间码只分享给你认识的人。联机需要网络；课程和练习仍可离线。</div>
+        <div class="arena-grid">
+          <section class="panel room-card" id="roomSetup">
+            <div class="room-card-title"><span class="room-icon host-icon">＋</span><div><h3>创建房间</h3><small>你是房主，最多 6 人同场 PK</small></div></div>
+            <label class="field-label" for="hostName">你的昵称</label><input class="text-input" id="hostName" maxlength="16" autocomplete="nickname" value="玩家 1">
+            <button class="primary full" id="createRoomBtn">创建实时房间</button>
+            <div class="room-divider"><span>或加入朋友的房间</span></div>
+            <label class="field-label" for="joinName">你的昵称</label><input class="text-input" id="joinName" maxlength="16" autocomplete="nickname" value="玩家">
+            <label class="field-label" for="roomCodeInput">房间码</label><div class="join-row"><input class="text-input code-input" id="roomCodeInput" maxlength="24" placeholder="输入朋友分享的房间码"><button class="secondary" id="joinRoomBtn">加入</button></div>
+            <p class="fine-print">使用 PeerJS Cloud 建立连接；答题和比分由房主设备通过加密的浏览器点对点连接同步。此版本不保存全站排行榜。</p>
+          </section>
+          <section class="panel room-lobby" id="roomLobby" hidden>
+            <div class="lobby-top"><div><span class="overline" id="roomRole">ROOM LOBBY</span><h3 id="lobbyTitle">房间已创建</h3></div><button class="icon-button" id="leaveRoomBtn" aria-label="离开房间">×</button></div>
+            <div class="room-code-box"><div><small>房间码 · 分享给朋友加入</small><strong id="roomCodeDisplay">——</strong></div><button class="secondary" id="copyRoomBtn">复制房间码</button></div>
+            <div class="lobby-status" id="lobbyStatus">正在连接房间服务…</div>
+            <div class="roster-heading"><span>房间玩家</span><span id="playerCount">0 / 6</span></div><div class="player-list" id="playerList"></div>
+            <button class="primary full" id="startMatchBtn" hidden>开始 8 题 PK</button>
+            <div class="lobby-hint" id="lobbyHint">至少需要 2 位玩家。房主保持页面打开，朋友才能继续加入。</div>
+          </section>
+          <section class="panel arena-board" id="arenaBoard">
+            <div class="board-top"><div><span class="overline">LOCAL HISTORY</span><h3>本机 PK 榜</h3><small>只保存在这台设备的浏览器中</small></div><span class="trophy">🏆</span></div>
+            <div id="leaderboard" class="leaderboard"></div>
+            <div class="board-foot">单场房间排行会在对战期间实时同步；本机 PK 榜不会上传到服务器。</div>
+          </section>
+        </div>
+        <section class="panel match-panel" id="matchPanel" hidden>
+          <div class="match-header"><div><span class="overline" id="matchLabel">LIVE MATCH</span><h3 id="matchHeading">第 1 题</h3></div><div class="timer-box"><span>本题剩余</span><b id="matchTimer">20</b><i>秒</i></div></div>
+          <div class="match-progress"><span id="matchProgressBar"></span></div>
+          <div class="match-meta"><span id="matchQuestionMeta">AI 基础 · 单选题</span><span id="matchAnswerCount">0 人已作答</span></div>
+          <h2 class="match-question" id="matchQuestion">等待题目…</h2><div class="match-options" id="matchOptions"></div><div class="match-feedback" id="matchFeedback" aria-live="polite"></div>
+          <div class="live-scoreboard"><div class="scoreboard-title"><b>实时比分</b><span>答对 +100</span></div><div id="liveScores" class="live-scores"></div></div>
+          <div class="round-controls"><span id="roundControlHint">等待房主开始</span><button class="secondary" id="nextRoundBtn" hidden>继续</button></div>
+        </section>
+        <section class="panel result-panel" id="resultPanel" hidden></section>
+      </section>
+
+      <section class="view" id="glossaryView">
+        <div class="glossary-header"><div><span class="overline">AI WORDS, CLEARLY EXPLAINED</span><h2>AI 词典</h2><p>按中文或英文搜索课程里的核心术语。</p></div><div class="glossary-count" id="glossaryCount">0 个词条</div></div>
+        <div class="search-wrap"><span>⌕</span><input id="glossarySearch" class="text-input" type="search" placeholder="试试：上下文工程、embedding、harness…" aria-label="搜索 AI 术语"></div>
+        <div class="glossary-filters" id="glossaryFilters"></div><div class="glossary-grid" id="glossaryGrid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><span>课程可离线学习 · 进度与本机 PK 榜保存在当前浏览器</span><span>联机房间使用昵称与临时房间码</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js" defer></script>
 </body>
 </html>
