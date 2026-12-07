@@ -1,13 +1,13 @@
 # AI 学习地图
 
-一个无需构建工具的中文 AI 入门学习平台，适合从模型原理学到 AI 应用工程。
+一个从模型原理到 AI 应用工程的中文互动学习平台，包含 7 节短课、术语说明、小测验和本地进度保存。
 
-## 本地查看
+## 本地离线查看
 
-直接打开 `outputs/index.html` 即可学习。页面和课程不依赖外部资源；学习进度保存在当前浏览器中。
+下载仓库中的 `index.html`，直接用浏览器打开即可。页面不依赖外部图片、字体或在线服务；学习进度保存在当前浏览器。
 
-## 发布到 GitHub Pages
+## GitHub Pages 与离线缓存
 
-仓库中的 GitHub Actions 工作流会把 `outputs/` 发布为 Pages 网站。首次在联网状态打开网站后，Service Worker 会缓存页面，之后可离线查看。浏览器可能需要几秒钟完成首次缓存。
+GitHub Actions 会在推送到 `main` 分支后自动发布网站。首次联网打开页面后，浏览器会缓存课程和离线文件；之后可离线查看。进度保存在当前设备的浏览器中。
 
-要启用 Pages：在仓库 Settings → Pages → Build and deployment 中选择 GitHub Actions。之后推送到 `main` 分支会自动发布。
+发布工作流位于 `.github/workflows/pages.yml`，网站文件位于仓库根目录。
