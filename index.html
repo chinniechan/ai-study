@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f4ef">
-  <meta name="description" content="加入 AI 城市修复队，用任务、Boss 挑战和好友组队学会 AI。">
-  <title>AI 城市冒险 · 修复队出发</title>
+  <meta name="description" content="用日常例子、图解和练习，循序渐进学懂 AI 的基础与工程概念。">
+  <title>AI 学习地图 · 从基础到应用</title>
   <link rel="manifest" href="manifest.json">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -18,78 +18,78 @@
 
     <section class="hero" id="top">
       <div class="hero-copy">
-        <div class="eyebrow">AI CITY · RESTORE THE SIGNAL</div>
-        <h1>AI 城市断电了。<br>来当修复队队长。</h1>
-        <p>接下修复任务，破解模型谜题，打败阶段 Boss。18 个短关卡带你从 AI 入门一路闯到系统工程。</p>
-        <div class="hero-actions"><button class="primary" id="continueBtn">继续冒险 <span>→</span></button><button class="text-button" data-view-link="arena">邀请队友 <span>↗</span></button></div>
-        <div class="hero-pills"><span>🗺️ 4 个区域</span><span>⚔️ 阶段 Boss</span><span>🤝 好友组队</span></div>
+        <div class="eyebrow">AI · FROM BASICS TO PRACTICE</div>
+        <h1>把 AI 的基础，<br>一步步学明白。</h1>
+        <p>从模型怎样学习和生成，到上下文工程、API、RAG、MCP 与 Agent。每个概念都配日常例子、图解和练习。</p>
+        <div class="hero-actions"><button class="primary" id="continueBtn">继续学习 <span>→</span></button><button class="text-button" data-view-link="arena">和朋友练习 <span>↗</span></button></div>
+        <div class="hero-pills"><span>18 节循序课程</span><span>概念流程图</span><span>离线可学</span></div>
       </div>
       <div class="hero-visual" aria-label="AI 系统由模型、上下文、工具和数据共同组成">
-        <div class="visual-caption">MISSION CONTROL · AI CITY</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="visual-core">⚡</div>
+        <div class="visual-caption">HOW AN AI SYSTEM WORKS</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="visual-core">AI</div>
         <span class="float-chip chip-model">模型 · Model</span><span class="float-chip chip-context">上下文 · Context</span><span class="float-chip chip-tools">工具 · Tools</span><span class="float-chip chip-data">数据 · Data</span>
-        <span class="visual-caption-bottom">主线任务：找回 AI 城市的信号</span>
+        <span class="visual-caption-bottom">模型 · 上下文 · 工具 · 数据</span>
       </div>
     </section>
 
     <div class="stats-row">
-      <div class="stat-card"><span class="stat-icon green">🧭</span><div><strong id="statLessons">0 / 18</strong><small>修复的关卡</small></div></div>
-      <div class="stat-card"><span class="stat-icon peach">🏅</span><div><strong id="statRank">新手探员</strong><small>探险等级</small></div></div>
-      <div class="stat-card"><span class="stat-icon blue">✦</span><div><strong id="statXP">0 XP</strong><small>能量点</small></div></div>
-      <div class="stat-card"><span class="stat-icon lilac">🏆</span><div><strong id="statBosses">0 / 4</strong><small>击败的 Boss</small></div></div>
+      <div class="stat-card"><span class="stat-icon green">课</span><div><strong id="statLessons">0 / 18</strong><small>已完成课程</small></div></div>
+      <div class="stat-card"><span class="stat-icon peach">问</span><div><strong id="statAccuracy">0%</strong><small>练习正确率</small></div></div>
+      <div class="stat-card"><span class="stat-icon blue">✓</span><div><strong id="statAnswered">0</strong><small>已回答题目</small></div></div>
+      <div class="stat-card"><span class="stat-icon lilac">进</span><div><strong id="statProgress">0%</strong><small>路线进度</small></div></div>
     </div>
 
     <nav class="main-nav" aria-label="学习平台导航">
-      <button class="nav-tab active" data-view="course">🗺️ 冒险地图</button><button class="nav-tab" data-view="arena">⚔️ 组队挑战</button><button class="nav-tab" data-view="glossary">📖 装备词典</button>
-      <span class="nav-caption">做任务，学会真正能用的 AI 知识</span>
+      <button class="nav-tab active" data-view="course">课程路线</button><button class="nav-tab" data-view="arena">朋友练习</button><button class="nav-tab" data-view="glossary">AI 词典</button>
+      <span class="nav-caption">理解概念，再用例子和问题巩固</span>
     </nav>
 
     <main>
       <section class="view active" id="courseView">
         <div class="course-layout">
           <aside class="roadmap panel">
-            <div class="roadmap-heading"><div><span class="overline">YOUR QUEST MAP</span><h2>冒险地图</h2></div><span class="course-count" id="courseCount">0 / 18</span></div>
+            <div class="roadmap-heading"><div><span class="overline">LEARNING PATH</span><h2>课程路线</h2></div><span class="course-count" id="courseCount">0 / 18</span></div>
             <div class="total-progress"><span id="totalProgress"></span></div>
             <div id="moduleList"></div>
-            <div class="level-note"><span class="level-icon">🏙️</span><div><b>主线任务</b><small>修复 AI 城市，找回失落的信号。</small></div></div>
+            <div class="level-note"><span class="level-icon">✦</span><div><b>学习建议</b><small>先理解概念，再做练习；不懂可以随时重看。</small></div></div>
           </aside>
           <section class="lesson-panel panel" id="lessonPanel" aria-live="polite"></section>
         </div>
       </section>
 
       <section class="view" id="arenaView">
-        <div class="arena-header"><div><span class="overline">LIVE ROOM · FRIENDS CHALLENGE</span><h2>好友挑战营</h2><p>个人赛争冠军，或分成修复队与信号队。叫上朋友讨论线索，答对题目为队伍充能。</p></div><div class="arena-badge">⚡ 最多 6 人</div></div>
+        <div class="arena-header"><div><span class="overline">OPTIONAL · STUDY TOGETHER</span><h2>和朋友一起练习</h2><p>可以各自答题，也可以分成两组讨论。通过解释答案来复习概念。</p></div><div class="arena-badge">最多 6 人</div></div>
         <div class="safety-note">请用昵称，不要填写真实姓名、联系方式或学校信息。房间码只分享给你认识的人。联机需要网络；课程和练习仍可离线。</div>
         <div class="arena-grid">
           <section class="panel room-card" id="roomSetup">
-            <div class="room-card-title"><span class="room-icon host-icon">＋</span><div><h3>创建挑战房</h3><small>最多 6 人，选个人赛或组队赛</small></div></div>
-            <label class="field-label" for="matchModeSelect">挑战模式</label><select class="text-input" id="matchModeSelect"><option value="solo">个人闯关 · 各自争冠</option><option value="team">好友组队 · 两队协作</option></select>
+            <div class="room-card-title"><span class="room-icon host-icon">＋</span><div><h3>创建练习房间</h3><small>最多 6 人，选择练习方式</small></div></div>
+            <label class="field-label" for="matchModeSelect">练习方式</label><select class="text-input" id="matchModeSelect"><option value="solo">各自练习 · 查看自己的理解</option><option value="team">分组讨论 · 比较两组答案</option></select>
             <label class="field-label" for="hostName">你的昵称</label><input class="text-input" id="hostName" maxlength="16" autocomplete="nickname" value="玩家 1">
-            <button class="primary full" id="createRoomBtn">开启冒险房间</button>
+            <button class="primary full" id="createRoomBtn">创建练习房间</button>
             <div class="room-divider"><span>或加入朋友的房间</span></div>
             <label class="field-label" for="joinName">你的昵称</label><input class="text-input" id="joinName" maxlength="16" autocomplete="nickname" value="玩家">
             <label class="field-label" for="roomCodeInput">房间码</label><div class="join-row"><input class="text-input code-input" id="roomCodeInput" maxlength="24" placeholder="输入朋友分享的房间码"><button class="secondary" id="joinRoomBtn">加入</button></div>
-            <p class="fine-print">使用 PeerJS Cloud 建立连接；答题和比分由房主设备通过加密的浏览器点对点连接同步。此版本不保存全站排行榜。</p>
+            <p class="fine-print">使用 PeerJS Cloud 建立连接；答题进度由房主设备通过浏览器点对点连接同步。练习记录仅保存在本机。</p>
           </section>
           <section class="panel room-lobby" id="roomLobby" hidden>
             <div class="lobby-top"><div><span class="overline" id="roomRole">ROOM LOBBY</span><h3 id="lobbyTitle">房间已创建</h3></div><button class="icon-button" id="leaveRoomBtn" aria-label="离开房间">×</button></div>
             <div class="room-code-box"><div><small>房间码 · 分享给朋友加入</small><strong id="roomCodeDisplay">——</strong></div><button class="secondary" id="copyRoomBtn">复制房间码</button></div>
             <div class="lobby-status" id="lobbyStatus">正在连接房间服务…</div>
             <div class="roster-heading"><span>房间玩家</span><span id="playerCount">0 / 6</span></div><div class="player-list" id="playerList"></div>
-            <button class="primary full" id="startMatchBtn" hidden>开始冒险</button>
+            <button class="primary full" id="startMatchBtn" hidden>开始练习</button>
             <div class="lobby-hint" id="lobbyHint">至少需要 2 位玩家。房主保持页面打开，朋友才能继续加入。</div>
           </section>
           <section class="panel arena-board" id="arenaBoard">
-            <div class="board-top"><div><span class="overline">LOCAL HISTORY</span><h3>本机 PK 榜</h3><small>只保存在这台设备的浏览器中</small></div><span class="trophy">🏆</span></div>
+            <div class="board-top"><div><span class="overline">PERSONAL REVIEW</span><h3>本机练习记录</h3><small>只保存在这台设备的浏览器中</small></div><span class="trophy">✓</span></div>
             <div id="leaderboard" class="leaderboard"></div>
-            <div class="board-foot">单场房间排行会在对战期间实时同步；本机 PK 榜不会上传到服务器。</div>
+            <div class="board-foot">记录仅用于自己复习，不上传到服务器。</div>
           </section>
         </div>
         <section class="panel match-panel" id="matchPanel" hidden>
-          <div class="match-header"><div><span class="overline" id="matchLabel">AI CITY QUEST</span><h3 id="matchHeading">第 1 题</h3></div><div class="timer-box"><span>能量倒计时</span><b id="matchTimer">20</b><i>秒</i></div></div>
+          <div class="match-header"><div><span class="overline" id="matchLabel">STUDY PRACTICE</span><h3 id="matchHeading">第 1 题</h3></div><div class="timer-box"><span>本题剩余</span><b id="matchTimer">20</b><i>秒</i></div></div>
           <div class="match-progress"><span id="matchProgressBar"></span></div>
           <div class="match-meta"><span id="matchQuestionMeta">AI 基础 · 单选题</span><span id="matchAnswerCount">0 人已作答</span></div>
           <h2 class="match-question" id="matchQuestion">等待题目…</h2><div class="match-options" id="matchOptions"></div><div class="match-feedback" id="matchFeedback" aria-live="polite"></div>
-          <div class="live-scoreboard"><div class="scoreboard-title"><b>实时比分</b><span>答对 +100</span></div><div id="liveScores" class="live-scores"></div></div>
+          <div class="live-scoreboard"><div class="scoreboard-title"><b>练习情况</b><span>用答案讨论概念</span></div><div id="liveScores" class="live-scores"></div></div>
           <div class="round-controls"><span id="roundControlHint">等待房主开始</span><button class="secondary" id="nextRoundBtn" hidden>继续</button></div>
         </section>
         <section class="panel result-panel" id="resultPanel" hidden></section>
@@ -102,9 +102,9 @@
       </section>
     </main>
 
-    <footer class="site-footer"><span>课程可离线学习 · 进度与本机 PK 榜保存在当前浏览器</span><span>联机房间使用昵称与临时房间码</span></footer>
+    <footer class="site-footer"><span>课程可离线学习 · 进度和练习记录保存在当前浏览器</span><span>朋友练习使用昵称与临时房间码</span></footer>
   </div>
   <div class="toast" id="toast" role="status"></div>
-  <script src="app.js?v=ai-city-2" defer></script>
+  <script src="app.js?v=ai-basics-1" defer></script>
 </body>
 </html>
